@@ -1,0 +1,316 @@
+.wid{
+    max-width: 1200px;
+    margin: auto;
+}
+.cont{
+    display: grid;
+    grid-template-columns: repeat(12, 50px);
+    grid-template-rows: repeat(6, 50px);
+    gap: 10px;
+    justify-content: center;
+}
+.box, .fmm, .got{
+    border: 1px solid yellow;
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bx1{
+    grid-column: 1/13;
+}
+.bx2{
+    grid-column: 1/7;
+}
+.bx3{
+    grid-column: 7/13;
+}
+.bx4{
+    grid-column: 1/5;
+}
+.bx5{
+    grid-column: 5/9;
+}
+.bx6{
+    grid-column: 9/13;
+}
+.bx7{
+    grid-column: 1/4;
+}
+.bx8{
+    grid-column: 4/7;
+}
+.bx9{
+    grid-column: 7/10;
+}
+.bx10{
+    grid-column: 10/13;
+}
+.bx11{
+    grid-column: 1/3;
+}
+.bx12{
+    grid-column: 3/5;
+}
+.bx13{
+    grid-column: 5/7;
+}
+.bx14{
+    grid-column: 7/9;
+}
+.bx15{
+    grid-column: 9/11;
+}
+.bx16{
+    grid-column: 11/13;
+}
+
+.cont2{
+    display: grid;
+    grid-template-columns: repeat(6, 120px);
+    grid-template-rows: repeat(12, 30px);
+    gap: 10px;
+    padding: 100px 0px;
+    justify-content: center;
+}
+.fm1{
+    grid-row: 1/13;
+}
+.fm2{
+    grid-row: 1/7;
+}
+.fm3{
+    grid-row: 7/13;
+}
+.fm4{
+    grid-row: 1/5;
+}
+.fm5{
+    grid-row: 5/9;
+}
+.fm6{
+    grid-row: 9/13;
+}
+.fm7{
+    grid-row: 1/4;
+}
+.fm8{
+    grid-row: 4/7;
+}
+.fm9{
+    grid-row: 7/10;
+}
+.fm10{
+    grid-row: 10/13;
+}
+.fm11{
+    grid-row: 1/3;
+}
+.fm12{
+    grid-row: 3/5;
+}
+.fm13{
+    grid-row: 5/7;
+}
+.fm14{
+    grid-row: 7/9;
+}
+.fm15{
+    grid-row: 9/11;
+}
+.fm16{
+    grid-row: 11/13;
+}
+
+.cont3{
+    display: grid;
+    grid-template-columns: repeat(14, 50px);
+    grid-template-rows: repeat(11, 25px);
+    gap: 10px;
+    justify-content: center;
+}
+.hj1{
+    grid-column: 1/3;
+}
+.hj2{
+    grid-column: 3/15;
+}
+.hj3{
+    grid-column: 1/4;
+}
+.hj4{
+    grid-column: 4/15;
+}
+.hj5{
+    grid-column: 1/5;
+}
+.hj6{
+    grid-column: 5/15;
+}
+.hj7{
+    grid-column:1/6 ;
+}
+.hj8{
+    grid-column: 6/15 ;
+}
+.hj9{
+    grid-column: 1/7;
+}
+.hj10{
+    grid-column: 7/15;
+}
+.hj11{
+    grid-column: 1/8;
+}
+.hj12{
+    grid-column: 8/15;
+}
+.hj13{
+    grid-column: 1/9;
+}
+.hj14{
+    grid-column: 9/15;
+}
+.hj15{
+    grid-column: 1/10;
+}
+.hj16{
+    grid-column: 10/15;
+}
+.hj17{
+    grid-column: 1/11;
+}
+.hj18{
+    grid-column: 11/15;
+}
+.hj19{
+    grid-column: 1/12;
+}
+.hj20{
+    grid-column: 12/15;
+}
+.hj21{
+    grid-column: 1/13;
+}
+.hj22{
+    grid-column: 13/15;
+}
+
+.cont4{
+    display: grid;
+    grid-template-columns: repeat(6, 80px);
+    grid-template-rows: repeat(4, 60px);
+    gap: 10px;
+    justify-content: center;
+    padding: 100px 0px;
+}
+.xyz{
+    border: 1px solid rgb(137, 44, 224);
+    background-color: rgb(131, 41, 215);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+.s1{
+    grid-row: 1/3;
+}
+.s3{
+    grid-column: 3/5;
+}
+.s5{
+    grid-row: 1/3;
+    grid-column: 6/7;
+}
+.s6{
+    grid-column: 2/4;
+}
+.s7{
+    grid-column: 4/5;
+    grid-row: 2/4;
+}
+.s9{
+    grid-column: 1/3;
+}
+.s10{
+    grid-row: 3/5;
+    grid-column: 3/4;
+}
+.s11{
+    grid-column: 5/7;
+}
+.s14{
+    grid-column: 4/6;
+}
+
+.main{
+    background-color: #733FC8;
+    border-radius: 12px;
+    padding: 20px;
+    color: white;
+}
+.pr{
+    font-size: 13px;
+    font-weight: 600;
+    color: #CFCFCF;
+}
+.dsp{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.pr1{
+    font-size: 12px;
+    font-weight: 500;
+}
+.tx{
+    font-size: 20px;
+    font-weight: 600;
+    color: #F3DEFF;
+}
+.prg{
+    font-size: 14px;
+    font-weight: 500;
+    color: #EDF2F8;
+}
+.cl2{
+    background-color: #49556B;
+}
+.cl3{
+    background-color: rgb(29, 122, 52);
+}
+.cl4{
+    background-color: #18202D;
+}
+.cl5{
+    background-color: rgb(15, 101, 32);
+}
+.figm{
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(4, 300px);
+    grid-template-rows: repeat(2, auto);
+    
+}
+.cl1{
+    grid-column: 1/3;
+    grid-row: 1/2;
+}
+.cl5{
+    /* grid-row: 1/4; */
+    grid-column: 4/5; 
+    grid-row: 1/3
+}
+.cl2{
+    grid-column: 3/4;
+    grid-row: 1/2;
+}
+.cl4{
+    /* grid-column: 3/5; */
+    grid-column: 2/4;
+    grid-row: 2/3;
+}
+.cl3{
+    grid-row: 2/3;
+    grid-column: 1/2;
+}
